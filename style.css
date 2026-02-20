@@ -1,0 +1,9 @@
+body{
+    text-align: center;
+    background-color: rgb(248, 81, 115);
+}
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 24px;
+}
